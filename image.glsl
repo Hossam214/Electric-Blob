@@ -2,11 +2,11 @@ void mainImage( out vec4 fragColor, in vec2 fragCoord )
 {
   vec2 uv = fragCoord / iResolution.xy;
 
-  vec3 sun = vec3(0.3, 0.7, 0.1);
-  vec3 sky = vec3(0.1, 0.05, 0.9);
+  vec3 sun = vec3(0.1, 0.5, 0.5);
+  vec3 sky = vec3(0.9, 0.5, 0.9);
 
-  float t = iTime * 0.5;
-  float bend = sin(uv.x * 8.0) * 0.05;
+  float t = iTime * uv.y;
+  float bend = sin(uv.x * 11.0) * 0.05;
   float x = uv.y * uv.y;
   float v = x * uv.x;
   float a = v / uv.y;
